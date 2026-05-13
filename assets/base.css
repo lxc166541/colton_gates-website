@@ -1,8 +1,8 @@
 * { box-sizing: border-box; }
 
-html { background-color: #1A1714; }
+html { background-color: #F2EFE6; }
 
-.shopify-section { background-color: #1A1714; color: #F2EFE6; }
+.shopify-section { background-color: #F2EFE6; color: #2B2B2B; }
 
 /* ============================================================
    Colton Gates — Brand Design System
@@ -17,11 +17,11 @@ html { background-color: #1A1714; }
   --color-cream: #F2EFE6;
   --color-antique-gold: #C8A46A;
 
-  /* Semantic tokens */
-  --color-bg-primary: #1A1714;
-  --color-bg-secondary: #2B2B2B;
-  --color-text-primary: #F2EFE6;
-  --color-text-secondary: #DCCDB8;
+  /* Semantic tokens — light earthy theme */
+  --color-bg-primary: #F2EFE6;
+  --color-bg-secondary: #DCCDB8;
+  --color-text-primary: #2B2B2B;
+  --color-text-secondary: #7E5A46;
   --color-accent: #C8A46A;
   --color-accent-hover: #A64B32;
 
@@ -39,35 +39,41 @@ html { background-color: #1A1714; }
   --space-2xl: 8rem;
 
   /* Dawn color-scheme semantic tokens (hex) */
-  --color-base-background-1: #1A1714;
-  --color-base-background-2: #2B2B2B;
-  --color-base-text: #F2EFE6;
+  --color-base-background-1: #F2EFE6;
+  --color-base-background-2: #DCCDB8;
+  --color-base-text: #2B2B2B;
   --color-base-accent-1: #C8A46A;
   --color-base-accent-2: #A64B32;
 
   /* Dawn color-scheme overrides — RGB triplets required by Dawn's rgb(var(--color-*)) pattern */
-  --color-background: 26,23,20;
-  --color-foreground: 242,239,230;
-  --color-background-contrast: 43,43,43;
+  --color-background: 242,239,230;
+  --color-foreground: 43,43,43;
+  --color-background-contrast: 220,205,184;
   --color-button: 200,164,106;
-  --color-button-text: 26,23,20;
+  --color-button-text: 242,239,230;
   --color-secondary-button: 43,43,43;
   --color-secondary-button-text: 200,164,106;
   --color-link: 200,164,106;
-  --color-badge-foreground: 242,239,230;
-  --color-badge-background: 43,43,43;
-  --color-badge-border: 242,239,230;
+  --color-badge-foreground: 43,43,43;
+  --color-badge-background: 220,205,184;
+  --color-badge-border: 43,43,43;
 }
 
 body {
-  background-color: var(--color-bg-primary);
-  color: var(--color-text-primary);
-  font-family: 'Cormorant Garamond', 'Garamond', serif;
-  font-size: 1.1rem;
-  font-weight: 400;
+  background-color: #F2EFE6;
+  color: #2B2B2B;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
 }
 
-h1, h2, h3, h4, h5, h6,
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+}
+
 .header__heading-link,
 .cg-maker-story__label,
 .banner__heading {
@@ -85,35 +91,53 @@ h1, h2, h3, h4, h5, h6,
   line-height: 1.1;
   letter-spacing: 0.02em;
   text-transform: none;
+  color: #2B2B2B;
 }
 
 /* Header & announcement bar */
-.header {
-  background-color: #1A1714;
+.header,
+.header-wrapper,
+.shopify-section-header-sticky,
+.shopify-section-header-wrapper {
+  background-color: #6F7A6B !important;
 }
 
+/* .gradient uses background shorthand — override with background-color + !important */
+.header-wrapper.gradient { background: #6F7A6B !important; }
+
 .header__heading-link,
-.header__menu-item {
-  color: #F2EFE6;
+.header__menu-item,
+.header__menu-item a,
+.header__menu-item span {
+  color: #F2EFE6 !important;
 }
 
 .announcement-bar {
-  background-color: #1A1714;
-  color: #DCCDB8;
+  background-color: #6F7A6B;
+  color: #F2EFE6;
 }
 
-/* .gradient uses background shorthand and appears later in this file — target
-   .header-wrapper.gradient to win on specificity without !important */
-.header-wrapper,
-.header-wrapper.gradient { background: #1A1714; }
-.shopify-section-header-sticky { background: #1A1714; }
-.shopify-section-header-wrapper { background: #1A1714; }
-
 /* Footer */
-.footer { background-color: #1A1714 !important; color: #F2EFE6 !important; }
-.footer__content-top { background-color: #1A1714; }
-.footer__content-bottom { background-color: #1A1714; border-top: 1px solid #C8A46A; }
-.footer a { color: #DCCDB8; }
+.footer,
+.footer__content-top,
+.footer__content-bottom {
+  background-color: #DCCDB8 !important;
+}
+
+.footer,
+.footer .footer__heading,
+.footer p,
+.footer li,
+.footer a,
+.footer span {
+  color: #2B2B2B !important;
+}
+
+.footer input {
+  background-color: #F2EFE6;
+  color: #2B2B2B;
+  border: 1px solid #7E5A46;
+}
 
 /* Hero CTA button */
 .banner__buttons .button {
@@ -130,9 +154,19 @@ h1, h2, h3, h4, h5, h6,
   color: #1A1714 !important;
 }
 
+.cg-maker-story {
+  background-color: #F2EFE6;
+}
+
+.cg-maker-story__photo-placeholder {
+  background-color: #DCCDB8 !important;
+  color: #7E5A46;
+}
+
 .cg-maker-story__body {
-  font-size: 1.5rem !important;
-  line-height: 1.7;
+  color: #7E5A46;
+  font-size: 1.1rem !important;
+  line-height: 1.8;
 }
 
 .cg-maker-story__label {
