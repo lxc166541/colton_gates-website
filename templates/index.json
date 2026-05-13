@@ -34,7 +34,11 @@
         "stack_images_on_mobile": false,
         "show_text_below": false
       }
+    },
+    "maker_story": {
+      "type": "cg-maker-story",
+      "settings": {}
     }
   },
-  "order": ["image_banner"]
+  "order": ["image_banner", "maker_story"]
 }

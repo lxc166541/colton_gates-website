@@ -1,0 +1,138 @@
+<div class="cg-maker-story">
+  <div class="cg-maker-story__inner">
+    <div class="cg-maker-story__left">
+      <p class="cg-maker-story__label">The Story Behind the Craft</p>
+      <h2 class="cg-maker-story__headline">Two ranch brands. Over 100 years of history. One modern mark of craftsmanship.</h2>
+      <p class="cg-maker-story__body">Colton Gates grew up surrounded by working ranches, worn leather, and the tools of men who built things to last. Every piece he makes carries that weight — cut by hand, tooled by hand, finished by hand. No shortcuts. No machines. Just craft.</p>
+      <a href="#" class="cg-maker-story__link">Read Our Story →</a>
+    </div>
+    <div class="cg-maker-story__right">
+      <div class="cg-maker-story__photo-placeholder">
+        <span>MAKER PHOTO</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% stylesheet %}
+.cg-maker-story {
+  background-color: #1A1714;
+  padding: 6rem 4rem;
+  border-top: 1px solid #C8A46A;
+}
+
+.cg-maker-story__inner {
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.cg-maker-story__left {
+  flex: 0 0 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.cg-maker-story__right {
+  flex: 0 0 40%;
+}
+
+.cg-maker-story__label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #C8A46A;
+  margin: 0;
+}
+
+.cg-maker-story__headline {
+  font-family: 'Cormorant Garamond', 'Cormorant', Georgia, serif;
+  font-style: italic;
+  font-size: 3rem;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #F2EFE6;
+  margin: 0;
+}
+
+.cg-maker-story__body {
+  font-family: 'Cormorant Garamond', 'Cormorant', Georgia, serif;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #DCCDB8;
+  margin: 0;
+}
+
+.cg-maker-story__link {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #C8A46A;
+  text-decoration: none;
+}
+
+.cg-maker-story__link:hover {
+  text-decoration: underline;
+}
+
+.cg-maker-story__photo-placeholder {
+  background-color: #2B2B2B;
+  aspect-ratio: 3 / 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.cg-maker-story__photo-placeholder span {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #6F7A6B;
+}
+
+@media (max-width: 749px) {
+  .cg-maker-story {
+    padding: 4rem 1.5rem;
+  }
+
+  .cg-maker-story__inner {
+    flex-direction: column-reverse;
+    gap: 2.5rem;
+  }
+
+  .cg-maker-story__left,
+  .cg-maker-story__right {
+    flex: none;
+    width: 100%;
+  }
+
+  .cg-maker-story__headline {
+    font-size: 2.2rem;
+  }
+}
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Maker Story",
+  "tag": "section",
+  "class": "section",
+  "settings": [],
+  "presets": [
+    {
+      "name": "Maker Story"
+    }
+  ]
+}
+{% endschema %}
