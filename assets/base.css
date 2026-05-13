@@ -2,7 +2,7 @@
 
 html { background-color: #1A1714; }
 
-.shopify-section { background-color: transparent; }
+.shopify-section { background-color: #1A1714; color: #F2EFE6; }
 
 /* ============================================================
    Colton Gates — Brand Design System
@@ -85,6 +85,27 @@ body {
 .header-wrapper.gradient { background: #1A1714; }
 .shopify-section-header-sticky { background: #1A1714; }
 .shopify-section-header-wrapper { background: #1A1714; }
+
+/* Footer */
+.footer { background-color: #1A1714 !important; color: #F2EFE6 !important; }
+.footer__content-top { background-color: #1A1714; }
+.footer__content-bottom { background-color: #1A1714; border-top: 1px solid #C8A46A; }
+.footer a { color: #DCCDB8; }
+
+/* Hero CTA button */
+.banner__buttons .button {
+  background-color: transparent !important;
+  border: 1px solid #C8A46A !important;
+  color: #F2EFE6 !important;
+  letter-spacing: 0.15em;
+  font-family: 'Trade Gothic Next', 'Trade Gothic', sans-serif;
+  font-size: 0.75rem;
+  padding: 1rem 2rem;
+}
+.banner__buttons .button:hover {
+  background-color: #C8A46A !important;
+  color: #1A1714 !important;
+}
 
 /* ============================================================
    Dawn base
