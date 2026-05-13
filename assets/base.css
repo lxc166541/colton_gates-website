@@ -1,3 +1,94 @@
+* { box-sizing: border-box; }
+
+html { background-color: #1A1714; }
+
+.shopify-section { background-color: transparent; }
+
+/* ============================================================
+   Colton Gates — Brand Design System
+   ============================================================ */
+:root {
+  /* Brand Colors */
+  --color-sage: #6F7A6B;
+  --color-desert-sand: #DCCDB8;
+  --color-rust: #A64B32;
+  --color-clay: #7E5A46;
+  --color-charcoal: #2B2B2B;
+  --color-cream: #F2EFE6;
+  --color-antique-gold: #C8A46A;
+
+  /* Semantic tokens */
+  --color-bg-primary: #1A1714;
+  --color-bg-secondary: #2B2B2B;
+  --color-text-primary: #F2EFE6;
+  --color-text-secondary: #DCCDB8;
+  --color-accent: #C8A46A;
+  --color-accent-hover: #A64B32;
+
+  /* Typography */
+  --font-heading: 'Trade Gothic Next', 'Trade Gothic', sans-serif;
+  --font-body: 'Cormorant Garamond', 'Garamond', serif;
+  --font-accent: 'Montserrat', sans-serif;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+  --space-xl: 4rem;
+  --space-2xl: 8rem;
+
+  /* Dawn color-scheme semantic tokens (hex) */
+  --color-base-background-1: #1A1714;
+  --color-base-background-2: #2B2B2B;
+  --color-base-text: #F2EFE6;
+  --color-base-accent-1: #C8A46A;
+  --color-base-accent-2: #A64B32;
+
+  /* Dawn color-scheme overrides — RGB triplets required by Dawn's rgb(var(--color-*)) pattern */
+  --color-background: 26,23,20;
+  --color-foreground: 242,239,230;
+  --color-background-contrast: 43,43,43;
+  --color-button: 200,164,106;
+  --color-button-text: 26,23,20;
+  --color-secondary-button: 43,43,43;
+  --color-secondary-button-text: 200,164,106;
+  --color-link: 200,164,106;
+  --color-badge-foreground: 242,239,230;
+  --color-badge-background: 43,43,43;
+  --color-badge-border: 242,239,230;
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+/* Header & announcement bar */
+.header {
+  background-color: #1A1714;
+}
+
+.header__heading-link,
+.header__menu-item {
+  color: #F2EFE6;
+}
+
+.announcement-bar {
+  background-color: #1A1714;
+  color: #DCCDB8;
+}
+
+/* .gradient uses background shorthand and appears later in this file — target
+   .header-wrapper.gradient to win on specificity without !important */
+.header-wrapper,
+.header-wrapper.gradient { background: #1A1714; }
+.shopify-section-header-sticky { background: #1A1714; }
+.shopify-section-header-wrapper { background: #1A1714; }
+
+/* ============================================================
+   Dawn base
+   ============================================================ */
 :root {
   --alpha-button-background: 1;
   --alpha-button-border: 1;
